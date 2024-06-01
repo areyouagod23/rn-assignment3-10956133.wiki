@@ -1,0 +1,1 @@
+![screenshot](https://github.com/areyouagod23/rn-assignment3-10956133/blob/main/assets/screenshot.PNG)
